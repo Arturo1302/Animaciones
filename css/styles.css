@@ -1,0 +1,46 @@
+.elemento {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+    font-family: Arial, sans-serif;
+    transition-property: width color;
+    transition-duration: 10s;
+    margin: 20px;
+}
+
+.elemento:hover {
+    background-color: mediumblue;
+    width: 1000px ;
+}
+.imagen {
+    width: 200px;
+    height: auto;
+    transition-property: width;
+    transition-duration: 10s;
+}
+
+.video {
+    width: 200px;
+    height: 200px;
+    transition-property: width;
+    transition-duration: 10s;
+}
+.elemento2 {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+    font-family: Arial, sans-serif;
+    transition-property: width color;
+    transition-duration: 10s;
+    margin: 20px;
+}
+.elemento2:hover {
+    
+    width: 1000px ;
+}
